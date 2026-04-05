@@ -19,5 +19,11 @@ export class Product {
         this.stock = stock
     }
 
+    displayDetails(): string {
+        return `${this.title} ${this.category}${this.description}  ${this.rating} ${this.stock} ${this.price}`
+    }
 
+    getPriceWithDiscount(): number {
+        return this.price - (this.price * this.discountPercentage)
+    }
 }
