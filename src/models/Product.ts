@@ -27,3 +27,8 @@ export class Product {
         return this.price - (this.price * this.discountPercentage)
     }
 }
+
+
+// const book = new Product(1, 'The SBA', 'These are the details you need to pass', 'groceries', 5.99, 3.5, 10, 0)
+
+// console.log(book)
