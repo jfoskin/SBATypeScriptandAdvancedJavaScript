@@ -4,19 +4,19 @@ export class Product {
     description: string
     category: string
     price: number
-    discountPercentage: number
     rating: number
     stock: number
+    discountPercentage: number | 0
 
-    constructor(id: number, title: string, description: string, category: string, price: number, discountPercentage: number, rating: number, stock: number) {
+    constructor(id: number, title: string, description: string, category: string, price: number, rating: number, stock: number, discountPercentage: number) {
         this.id = id
         this.title = title
         this.description = description
         this.category = category
         this.price = price
-        this.discountPercentage = discountPercentage
         this.rating = rating
         this.stock = stock
+        this.discountPercentage = discountPercentage
     }
 
     displayDetails(): string {
