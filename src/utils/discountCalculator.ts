@@ -5,6 +5,11 @@ import { Product } from "../models/Product"
 
 
 
-export const calculateDiscount = (product: Product) => {
+export const calculateDiscount = (product: Product): number => {
     return product.price * product.discountPercentage
 }
+
+
+// const book = new Product(1, 'The SBA', 'These are the details you need to pass', 'groceries', 100, 3.5, 10, 0.1)
+
+// console.log(calculateDiscount(book))
