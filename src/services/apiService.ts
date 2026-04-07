@@ -1,10 +1,17 @@
 //functions to fetch data
 
-const getProducts = async () => {
-    let data = await fetch('https://dummyjson.com/products')
-        .then(res => res.json())
+export const getProducts = async () => {
+    try {
 
-    console.log(data)
+        let response = await fetch('https://dummyjson.com/products')
+        const data = await response.json()
+
+        console.log(data)
+    } catch (error) {
+        console.log(error)
+    }
 }
 
-getProducts()
+// getProducts()
+
+
