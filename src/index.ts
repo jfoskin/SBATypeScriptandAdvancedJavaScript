@@ -1,5 +1,5 @@
-import { Product } from '../src/models/Product'
-import { ErrorHandling } from '../src/utils/errorHandler'
+import { Product } from '../src/models/Product.ts'
+import { ErrorHandling } from '../src/utils/errorHandler.ts'
 import { getProducts } from '../src/services/apiService.ts'
 import { calculateTax } from '../src/utils/taxCalculator.ts'
 import { calculateDiscount } from '../src/utils/discountCalculator.ts'

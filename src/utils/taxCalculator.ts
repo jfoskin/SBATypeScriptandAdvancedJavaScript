@@ -1,6 +1,6 @@
-import { Product } from '../models/Product'
+import { Product } from '../models/Product.ts'
 
-const calculateTax = (product: Product, tax: number = .0475): number => {
+export const calculateTax = (product: Product, tax: number = .0475): number => {
     if (product.category === 'groceries') {
         tax = .03
         return product.price * tax
