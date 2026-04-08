@@ -6,7 +6,7 @@ export class ErrorHandling {
         this.theError = theError
     }
 
-    handleError(error: string) {
+    handleError(theError: string) {
         return `The Error is ${this.theError}`
     }
 
