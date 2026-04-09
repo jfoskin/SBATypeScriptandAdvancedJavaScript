@@ -1,6 +1,6 @@
 import { Product } from '../src/models/Product.ts'
 import { ErrorHandling } from '../src/utils/errorHandler.ts'
-import { getProducts } from '../src/services/apiService.ts'
+import { getProducts, getProduct } from '../src/services/apiService.ts'
 import { calculateTax } from '../src/utils/taxCalculator.ts'
 import { calculateDiscount } from '../src/utils/discountCalculator.ts'
 
@@ -10,6 +10,30 @@ const blanket = new Product(1, 'The warm', 'These are the details you need to pa
 const camera = new Product(1, 'Sony', 'These are the details you need to pass about the camera', 'retail', 150.00, 2.7, 10, 0)
 
 
+
+
+const getProductInstance = async (id: number) => {
+    try {
+        let response = await getProduct(id)
+        console.log(response)
+
+    } catch (error) {
+        console.error(`hello Error:`, error)
+    }
+
+}
+
+
+const getProductsInstances = async () => {
+    try {
+        let response = await getProducts()
+        console.log(response)
+
+    } catch (error) {
+        console.error(`hello Error:`, error)
+    }
+
+}
 
 
 const createProductInstance = async (newProduct: Product) => {
@@ -27,7 +51,8 @@ const createProductInstance = async (newProduct: Product) => {
 
 }
 
+// getProductInstance(2)
 
-createProductInstance(camera)
+// createProductInstance(camera)
 
 
